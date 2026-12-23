@@ -75,7 +75,7 @@ The book and notebooks are organized in **5 parts**:
 | 19 | Deep Q-Learning | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HernanDiaz/deep-learning/blob/main/en/19_Deep_Q_Learning.ipynb) | [![YouTube](https://img.shields.io/badge/YouTube-Video-red?logo=youtube)](https://youtu.be/lSUQLJO5PW8) |
 | 20 | Proximal Policy Optimization (PPO) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HernanDiaz/deep-learning/blob/main/en/20_Proximal_Policy_Optimization_PPO.ipynb) | [![YouTube](https://img.shields.io/badge/YouTube-Video-red?logo=youtube)](https://youtu.be/WPcua5ITGho) |
 
-> 🇪🇸 ¿Prefieres los notebooks en español? Están en la carpeta [`/es`](./es).
+> 🇪🇸 ¿Prefieres los notebooks en español? Están en la [carpeta principal del repositorio](../README.md).
 
 ---
 
